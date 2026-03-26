@@ -77,6 +77,13 @@ int length(char *s){
 
 }
 
+void get_min_max_temp(int* min, int *max){
+    *min=10;
+    *max=25;
+}
+
+
+
 int main(){
    char welcome[]={'H','e','l','l','o', ' ', 'w', 'o','r','l','d',0 };
    cout << length(welcome);
